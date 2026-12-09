@@ -141,4 +141,3 @@ We discovered that modifying the `user_id` parameter in the URL allowed us to ac
 
 **Security Recommendation:**
 
-Developers should implement proper server-side authorization checks for every request and ensure users can access only the resources they are permitted to view.
