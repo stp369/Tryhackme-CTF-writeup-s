@@ -1,5 +1,5 @@
 
-# The Coat Check – IDOR (Insecure Direct Object Reference)
+# The Coat Check
 ![](images/1.png)
 ## 1. Introduction
 
